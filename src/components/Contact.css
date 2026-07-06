@@ -1,0 +1,90 @@
+.contact-section {
+  padding: 90px 24px;
+  max-width: 800px;
+  margin: 60px auto;
+
+  background: linear-gradient(135deg, #0f172a, #111827);
+  color: #fff;
+
+  border-radius: 28px;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.45);
+}
+
+/* HEADER */
+.contact-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.contact-header h2 {
+  font-size: 2.5rem;
+  margin: 0;
+  background: linear-gradient(90deg, #38bdf8, #a78bfa);
+  
+  -webkit-text-fill-color: transparent;
+}
+
+.contact-header p {
+  margin-top: 10px;
+  color: #cbd5e1;
+  line-height: 1.8;
+}
+
+/* CONTACT LIST */
+.contact-list {
+  display: grid;
+  gap: 16px;
+  margin-top: 25px;
+}
+
+/* LINK CARD STYLE */
+.contact-link {
+  display: block;
+  padding: 14px 18px;
+
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+
+  color: #38bdf8;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  position: relative;
+  overflow: hidden;
+}
+
+/* hover effect */
+.contact-link:hover {
+  transform: translateY(-5px);
+  border-color: rgba(56, 189, 248, 0.4);
+  box-shadow: 0 20px 40px rgba(56, 189, 248, 0.15);
+  color: #a78bfa;
+}
+
+/* glow animation */
+.contact-link::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top left, rgba(56,189,248,0.15), transparent 60%);
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.contact-link:hover::before {
+  opacity: 1;
+}
+
+/* RESPONSIVE */
+@media (max-width: 760px) {
+  .contact-section {
+    padding: 60px 18px;
+  }
+
+  .contact-header h2 {
+    font-size: 2rem;
+  }
+}

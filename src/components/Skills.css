@@ -1,0 +1,39 @@
+.skills-section {
+  padding: 80px 24px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 32px;
+  box-shadow: 0 28px 80px rgba(15, 23, 42, 0.08);
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.skills-section h2 {
+  margin: 0 0 24px;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  color: #0f172a;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.skill-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 100px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.12);
+  color: #111827;
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  .skills-section {
+    padding: 60px 18px;
+  }
+}
